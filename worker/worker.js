@@ -1,7 +1,7 @@
 /**
  * The free server of Tamreeni, for a Cloudflare Worker: notifications at set times, and WHOOP.
  * Binding:   DB (KV namespace)
- * Variables: APP (address of the app, e.g. https://name.github.io/my-workout/)
+ * Variables: APP (address of the app, e.g. https://my-workout-cyan.vercel.app/)
  *            WHOOP_ID, WHOOP_SECRET (secrets, only for WHOOP)
  * Trigger:   cron "* /5 * * * *" without the space
  * Every phone has a random key. It is stored only as a hash, and it opens only its own record.
