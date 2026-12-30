@@ -1,0 +1,10 @@
+name = "tamreeni"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+[vars]
+APP = "https://mohamedfaiz3020.github.io/my-workout/"
+[triggers]
+crons = ["*/5 * * * *"]
+[[kv_namespaces]]
+binding = "DB"
+id = "PUT_YOUR_KV_ID_HERE"
